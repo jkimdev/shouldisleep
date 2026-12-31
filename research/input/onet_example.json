@@ -1,0 +1,20 @@
+{
+  "occupation_code": "15-1252.00",
+  "source_id": "ONET",
+  "importance_standardized": {
+    "K": 94,
+    "L": 72,
+    "E": null,
+    "J": 66,
+    "T": 75
+  },
+  "normalized": {
+    "K": 0.94,
+    "L": 0.72,
+    "E": null,
+    "J": 0.66,
+    "T": 0.75
+  },
+  "weights": null,
+  "mapping_grade": "C"
+}

@@ -1,0 +1,115 @@
+{
+  "version": "2026-12-30.1",
+  "order": [
+    "K",
+    "L",
+    "E",
+    "J",
+    "T"
+  ],
+  "grade": "D",
+  "sources": [
+    "PLAN",
+    "DESIGN"
+  ],
+  "defaults": {
+    "difficulty": [
+      800,
+      700,
+      1100,
+      900,
+      250
+    ],
+    "beta": [
+      0.4,
+      0.35,
+      0.05,
+      0.15,
+      0
+    ],
+    "alpha": [
+      0,
+      0,
+      0,
+      0,
+      0.6
+    ],
+    "forget": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gamma": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rate": 0.25,
+    "hours": 60,
+    "years": 20,
+    "target": 75,
+    "floor": 60,
+    "initial": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "occupation": "소프트웨어",
+    "model": "improved",
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.15,
+      0.2
+    ],
+    "substeps": 1,
+    "wait": 24,
+    "custom": [
+      12,
+      15,
+      12,
+      9,
+      12
+    ],
+    "starts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "annual": [],
+    "income": 40000000,
+    "goal": 80000000,
+    "cost": 3000,
+    "opportunity": 10000,
+    "discount": 0.03,
+    "ai_cost": 30000,
+    "alternative": 0,
+    "seed": 42,
+    "runs": 1000
+  },
+  "uncertainty": {
+    "distribution": "triangular",
+    "minimum": 0.75,
+    "mode": 1,
+    "maximum": 1.25,
+    "multipliers": [
+      "rate",
+      "efficiency",
+      "alpha",
+      "difficulty_K",
+      "difficulty_L",
+      "difficulty_E",
+      "difficulty_J",
+      "difficulty_T"
+    ]
+  }
+}

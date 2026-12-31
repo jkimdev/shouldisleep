@@ -1,0 +1,61 @@
+occupation_id,stage,task,stage_anchor,review,responsibility,ai_condition,observed_weights,observed_floor,rubric_grade,source_id
+backend,entry,주문 중복을 막는 서버 설계,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+backend,junior,주문 중복을 막는 서버 설계,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+backend,intermediate,주문 중복을 막는 서버 설계,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+backend,proficient,주문 중복을 막는 서버 설계,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+backend,expert,주문 중복을 막는 서버 설계,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+backend,master,주문 중복을 막는 서버 설계,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+ai_engineer,entry,모델 교체 전후 서빙 품질 비교,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+ai_engineer,junior,모델 교체 전후 서빙 품질 비교,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+ai_engineer,intermediate,모델 교체 전후 서빙 품질 비교,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+ai_engineer,proficient,모델 교체 전후 서빙 품질 비교,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+ai_engineer,expert,모델 교체 전후 서빙 품질 비교,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+ai_engineer,master,모델 교체 전후 서빙 품질 비교,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+data_scientist,entry,실험 단위에 맞게 효과 추정,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+data_scientist,junior,실험 단위에 맞게 효과 추정,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+data_scientist,intermediate,실험 단위에 맞게 효과 추정,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+data_scientist,proficient,실험 단위에 맞게 효과 추정,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+data_scientist,expert,실험 단위에 맞게 효과 추정,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+data_scientist,master,실험 단위에 맞게 효과 추정,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+iot_architect,entry,현장 센서 장애 원인 분리,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+iot_architect,junior,현장 센서 장애 원인 분리,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+iot_architect,intermediate,현장 센서 장애 원인 분리,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+iot_architect,proficient,현장 센서 장애 원인 분리,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+iot_architect,expert,현장 센서 장애 원인 분리,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+iot_architect,master,현장 센서 장애 원인 분리,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+physician,entry,모의 기록의 상충 정보 식별,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+physician,junior,모의 기록의 상충 정보 식별,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+physician,intermediate,모의 기록의 상충 정보 식별,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+physician,proficient,모의 기록의 상충 정보 식별,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+physician,expert,모의 기록의 상충 정보 식별,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+physician,master,모의 기록의 상충 정보 식별,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+lawyer,entry,가상 사건의 쟁점과 근거 정리,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+lawyer,junior,가상 사건의 쟁점과 근거 정리,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+lawyer,intermediate,가상 사건의 쟁점과 근거 정리,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+lawyer,proficient,가상 사건의 쟁점과 근거 정리,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+lawyer,expert,가상 사건의 쟁점과 근거 정리,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+lawyer,master,가상 사건의 쟁점과 근거 정리,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+mathematician,entry,가정 변화에 따른 명제의 범위 설명,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+mathematician,junior,가정 변화에 따른 명제의 범위 설명,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+mathematician,intermediate,가정 변화에 따른 명제의 범위 설명,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+mathematician,proficient,가정 변화에 따른 명제의 범위 설명,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+mathematician,expert,가정 변화에 따른 명제의 범위 설명,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+mathematician,master,가정 변화에 따른 명제의 범위 설명,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+analyst,entry,업무 흐름 개선 대안 비교,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+analyst,junior,업무 흐름 개선 대안 비교,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+analyst,intermediate,업무 흐름 개선 대안 비교,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+analyst,proficient,업무 흐름 개선 대안 비교,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+analyst,expert,업무 흐름 개선 대안 비교,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+analyst,master,업무 흐름 개선 대안 비교,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+designer,entry,접근성 요구에 맞춘 안내물 제작,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+designer,junior,접근성 요구에 맞춘 안내물 제작,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+designer,intermediate,접근성 요구에 맞춘 안내물 제작,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+designer,proficient,접근성 요구에 맞춘 안내물 제작,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+designer,expert,접근성 요구에 맞춘 안내물 제작,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+designer,master,접근성 요구에 맞춘 안내물 제작,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+aquaculture,entry,기기 기록과 현장 관측 대조,예시를 따라 작업을 분할한다,직접 지도,개별 단계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+aquaculture,junior,기기 기록과 현장 관측 대조,일상 사례를 체크리스트로 수행한다,작업마다 검토,정해진 과제,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+aquaculture,intermediate,기기 기록과 현장 관측 대조,새 입력에서도 과제를 완수한다,예외 시 검토,전체 산출물,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+aquaculture,proficient,기기 기록과 현장 관측 대조,실패 원인을 진단하고 복구한다,복잡한 사례 자문,복구 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+aquaculture,expert,기기 기록과 현장 관측 대조,불확실한 사례의 판단 기준을 설명한다,독립 수행 및 동료 검토,팀 품질,AI 허용·금지 점수를 각각 수집,,,D,DESIGN
+aquaculture,master,기기 기록과 현장 관측 대조,독립 평가 도구를 설계하고 개선한다,조직 간 검토,평가 체계,AI 허용·금지 점수를 각각 수집,,,D,DESIGN

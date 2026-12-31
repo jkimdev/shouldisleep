@@ -1,0 +1,7 @@
+curve,equation,use,limitation,source_id,fitted_params
+linear,a+b*h,짧은 학습 구간,포화 없이 범위 초과,DESIGN,
+logarithmic,a+b*log(1+h/c),초기 빠른 증가,상한 부재,DESIGN,
+exponential,a+(m-a)*(1-exp(-h/H)),점근 상한,정체 구간 및 전제 지식 생략,CURVE,
+power_error,m-c*(h+h0)^(-p),완만한 후기 개선,개인별 절편·집단 평균의 혼동,CURVE,
+logistic,m/(1+exp(-k*(h-h0))),도입 지연과 중간 가속,초기값에 민감,DESIGN,
+gompertz,m*exp(-exp(-k*(h-h0))),비대칭 S자 성장,후기 자료 부족 시 불안정,DESIGN,

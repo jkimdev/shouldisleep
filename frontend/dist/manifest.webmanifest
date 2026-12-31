@@ -1,0 +1,17 @@
+{
+  "name": "shouldIsleep — AI 기다리면서 자도 됨?",
+  "short_name": "shouldIsleep",
+  "description": "탭 4번이면 끝. 지금 공부할지, AI 기다리면서 잘지 처방전 뽑아 줌",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    {"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

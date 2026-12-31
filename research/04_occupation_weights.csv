@@ -1,0 +1,10 @@
+field_id,name_ko,K,L,E,J,T,grade,source_id
+software,소프트웨어,0.20,0.25,0.20,0.15,0.20,D,PLAN
+ai_data,AI·데이터과학,0.25,0.20,0.25,0.20,0.10,D,PLAN
+iot,IoT·임베디드,0.20,0.20,0.35,0.20,0.05,D,PLAN
+medicine,의학,0.30,0.15,0.30,0.20,0.05,D,PLAN
+law,법률,0.30,0.25,0.15,0.25,0.05,D,PLAN
+mathematics,수학,0.30,0.40,0.10,0.15,0.05,D,PLAN
+business,경영,0.15,0.15,0.30,0.35,0.05,D,PLAN
+design,디자인,0.15,0.15,0.30,0.25,0.15,D,PLAN
+aquaculture,양식업,0.20,0.15,0.40,0.20,0.05,D,PLAN

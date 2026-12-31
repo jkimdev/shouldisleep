@@ -1,0 +1,16 @@
+from_id,to_id,skill,transfer,measured_before,measured_after,grade,validation_task
+backend,ai_engineer,K,,,,U,지연·정확도·비용을 별도 기록
+backend,ai_engineer,L,,,,U,지연·정확도·비용을 별도 기록
+backend,ai_engineer,E,,,,U,지연·정확도·비용을 별도 기록
+backend,ai_engineer,J,,,,U,지연·정확도·비용을 별도 기록
+backend,ai_engineer,T,,,,U,지연·정확도·비용을 별도 기록
+backend,data_scientist,K,,,,U,보류 데이터의 추정 오차와 재현성 평가
+backend,data_scientist,L,,,,U,보류 데이터의 추정 오차와 재현성 평가
+backend,data_scientist,E,,,,U,보류 데이터의 추정 오차와 재현성 평가
+backend,data_scientist,J,,,,U,보류 데이터의 추정 오차와 재현성 평가
+backend,data_scientist,T,,,,U,보류 데이터의 추정 오차와 재현성 평가
+backend,iot_architect,K,,,,U,시험대에서 전원·통신·시간 편차 재현
+backend,iot_architect,L,,,,U,시험대에서 전원·통신·시간 편차 재현
+backend,iot_architect,E,,,,U,시험대에서 전원·통신·시간 편차 재현
+backend,iot_architect,J,,,,U,시험대에서 전원·통신·시간 편차 재현
+backend,iot_architect,T,,,,U,시험대에서 전원·통신·시간 편차 재현

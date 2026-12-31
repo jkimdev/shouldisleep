@@ -1,0 +1,10 @@
+to_id,assumed_q,expert_month,hours_to_expert,saved_hours_vs_q0,nominal_cost_krw,grade
+ai_engineer,0,78,4680.0,0.0,63180000,D
+ai_engineer,0.5,58,3480.0,1200.0,46980000,D
+ai_engineer,1,23,1380.0,3300.0,18630000,D
+data_scientist,0,78,4680.0,0.0,63180000,D
+data_scientist,0.5,58,3480.0,1200.0,46980000,D
+data_scientist,1,23,1380.0,3300.0,18630000,D
+iot_architect,0,79,4740.0,0.0,63990000,D
+iot_architect,0.5,58,3480.0,1260.0,46980000,D
+iot_architect,1,24,1440.0,3300.0,19440000,D

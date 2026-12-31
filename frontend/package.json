@@ -1,0 +1,20 @@
+{
+  "name": "shouldisleep",
+  "private": true,
+  "scripts": {
+    "prepare:math": "node scripts/math.mjs",
+    "dev": "npm run prepare:math && next dev",
+    "build": "npm run prepare:math && next build",
+    "start": "next start",
+    "build:static": "node scripts/build.mjs",
+    "check": "tsc --noEmit -p tsconfig.static.json"
+  },
+  "dependencies": {
+    "next": "^15.5.0", "react": "^19.1.0", "react-dom": "^19.1.0",
+    "echarts": "^5.6.0", "katex": "^0.16.22"
+  },
+  "devDependencies": {
+    "@types/node": "^22", "@types/react": "^19", "@types/react-dom": "^19",
+    "typescript": "^5.4.5", "esbuild": "^0.21.5", "tailwindcss": "^3.4.17", "postcss": "^8.4.49", "autoprefixer": "^10.4.20"
+  }
+}

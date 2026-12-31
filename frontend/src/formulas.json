@@ -1,0 +1,17 @@
+{
+ "ai":"A(t)=1-e^{-rt}",
+ "score":"P(t)=\\sum_{i=1}^{5}w_iX_i(t)",
+ "growth":"\\frac{dX_i}{dt}=\\underbrace{\\frac{u_i}{H_i}(1+\\beta_i A)(100-X_i)}_{\\text{learning}}-d_iX_i",
+ "original":"d_i=\\alpha_i r,\\qquad s_i(t)=1",
+ "improved":"d_i=f_i,\\qquad s_i(t)=e^{-\\alpha_i rt}",
+ "market":"M(t)=\\sum_i w_i X_i(t)(1+\\gamma_i A)s_i(t)",
+ "utility":"U(T)=\\int_0^T [B(t)-C(t)]e^{-\\delta t}\\,dt",
+ "budget":"\\sum_i u_i \\le U_{\\rm hours},\\quad u_i\\ge0",
+ "target":"P\\ge P^*,\\quad \\min(X_K,X_L,X_E,X_J)\\ge X^*",
+ "benefit":"B_m=\\frac{(Y_{\\rm goal}-Y_0)(M_m-M_{0,m})}{1200}",
+ "cost":"C_m=h_m[c+\\max(o,v)]+c_{\\rm AI}\\,\\mathbf{1}_{h_m>0}",
+ "monthly":"U_n=\\sum_{m=1}^{n}(B_m-C_m)e^{-\\delta m/12}",
+ "roi":"\\mathrm{ROI}=\\frac{U_n}{\\sum_{m=1}^{n}C_m e^{-\\delta m/12}}",
+ "solver":"X'=X e^{-(k+d)\\Delta t}+\\frac{100k}{k+d}\\left(1-e^{-(k+d)\\Delta t}\\right)",
+ "objectives":"\\min T_{\\rm expert},\\qquad \\max P(T)"
+}

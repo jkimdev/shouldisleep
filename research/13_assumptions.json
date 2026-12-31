@@ -1,0 +1,350 @@
+{
+  "version": "2026-12-30.1",
+  "scope": "탐색용 범위. 관측 신뢰구간과 API 허용 범위는 별도.",
+  "parameters": {
+    "difficulty": {
+      "default": [
+        800,
+        700,
+        1100,
+        900,
+        250
+      ],
+      "unit": "h",
+      "exploration_range": [
+        125,
+        2200
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "beta": {
+      "default": [
+        0.4,
+        0.35,
+        0.05,
+        0.15,
+        0
+      ],
+      "unit": "1",
+      "exploration_range": [
+        0,
+        1
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "alpha": {
+      "default": [
+        0,
+        0,
+        0,
+        0,
+        0.6
+      ],
+      "unit": "1",
+      "exploration_range": [
+        0,
+        1
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "forget": {
+      "default": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit": "1/year",
+      "exploration_range": [
+        0,
+        0.1
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "gamma": {
+      "default": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit": "1",
+      "exploration_range": [
+        0,
+        1
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "rate": {
+      "default": 0.25,
+      "unit": "1/year",
+      "exploration_range": [
+        0,
+        1
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "hours": {
+      "default": 60,
+      "unit": "h/month",
+      "exploration_range": [
+        0,
+        120
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "years": {
+      "default": 20,
+      "unit": "year",
+      "exploration_range": [
+        1,
+        30
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "target": {
+      "default": 75,
+      "unit": "points",
+      "exploration_range": [
+        0,
+        100
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "floor": {
+      "default": 60,
+      "unit": "points",
+      "exploration_range": [
+        0,
+        100
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "initial": {
+      "default": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "unit": "points",
+      "exploration_range": [
+        0,
+        100
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "occupation": {
+      "default": "소프트웨어",
+      "unit": "label",
+      "exploration_range": null,
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "model": {
+      "default": "improved",
+      "unit": "enum",
+      "exploration_range": null,
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "weights": {
+      "default": [
+        0.2,
+        0.25,
+        0.2,
+        0.15,
+        0.2
+      ],
+      "unit": "1",
+      "exploration_range": [
+        0,
+        1
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "PLAN"
+    },
+    "substeps": {
+      "default": 1,
+      "unit": "steps/month",
+      "exploration_range": [
+        1,
+        4
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "wait": {
+      "default": 24,
+      "unit": "month",
+      "exploration_range": [
+        0,
+        240
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "custom": {
+      "default": [
+        12,
+        15,
+        12,
+        9,
+        12
+      ],
+      "unit": "h/month",
+      "exploration_range": null,
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "starts": {
+      "default": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit": "month",
+      "exploration_range": null,
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "annual": {
+      "default": [],
+      "unit": "h/month per year",
+      "exploration_range": null,
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "income": {
+      "default": 40000000,
+      "unit": "KRW/year",
+      "exploration_range": [
+        0,
+        100000000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "goal": {
+      "default": 80000000,
+      "unit": "KRW/year",
+      "exploration_range": [
+        0,
+        200000000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "cost": {
+      "default": 3000,
+      "unit": "KRW/h",
+      "exploration_range": [
+        0,
+        30000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "opportunity": {
+      "default": 10000,
+      "unit": "KRW/h",
+      "exploration_range": [
+        0,
+        50000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "discount": {
+      "default": 0.03,
+      "unit": "1/year",
+      "exploration_range": [
+        0,
+        0.2
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "ai_cost": {
+      "default": 30000,
+      "unit": "KRW/month",
+      "exploration_range": [
+        0,
+        300000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "alternative": {
+      "default": 0,
+      "unit": "KRW/h",
+      "exploration_range": [
+        0,
+        50000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "seed": {
+      "default": 42,
+      "unit": "integer",
+      "exploration_range": null,
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    },
+    "runs": {
+      "default": 1000,
+      "unit": "count",
+      "exploration_range": [
+        1,
+        5000
+      ],
+      "estimate": null,
+      "grade": "D",
+      "source_id": "DESIGN"
+    }
+  }
+}

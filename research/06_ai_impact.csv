@@ -1,0 +1,9 @@
+source_id,population,design,outcome,estimate,unit,interpretation,mapped_alpha,mapped_beta,mapped_gamma
+QJE,customer_support,field_rollout,resolved_per_hour,15,percent_change,업무 생산성 보완,,,
+METR,experienced_developer,randomized_trial,completion_time,19,percent_change,작업시간 증가,,,
+MIT,professional_writing,randomized_trial,completion_time,-40,percent_change,작업시간 감소,,,
+MATH,student_math,randomized_trial,unaided_performance,,,도구 설계에 따른 독립 수행 차이,,,
+ILO,multiple,exposure_index,potential_exposure,,,기술적 노출 추정,,,
+CLAUDE,multiple,usage_logs,platform_activity,,,도구 사용 유형,,,
+MS,multiple,usage_logs,platform_activity,,,업무 활동 적용 가능성,,,
+WEF,multiple,employer_survey,expectation,,,고용주 예상,,,

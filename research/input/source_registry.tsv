@@ -1,0 +1,28 @@
+source_id	title	url	edition	region	sample_method	limit	reuse
+PLAN	서비스 기획 원안	../plan.md	프로젝트 원안	해당 없음	사용자 제시 시나리오	교정 표본 없음	프로젝트 내부 입력
+DESIGN	모형 설계	../DESIGN.md	서비스 v1	해당 없음	구현 전 검토 및 계산 계약	교정 표본 없음	프로젝트 내부 입력
+BLS	Occupation Profiles	https://www.bls.gov/oes/current/oes_stru.htm	OEWS May 2025	미국	직업 통계 집계 목록의 코드와 영문 명칭	일부 행은 복수 SOC 세분류의 통계 집계	공공영역. BLS 출처 표시. https://www.bls.gov/opub/copyright-information.htm
+ONET	Software Developers	https://www.onetonline.org/link/details/15-1252.00	2026 상세 프로필	미국	15-1252.00의 공개 중요도 점수 4개	표본수와 직무 경력별 분포는 이 추출에 없음	USDOL/ETA O*NET 31.1 Database, CC BY 4.0. https://www.onetcenter.org/license_db.html
+SCALE	Scales and standardized scores	https://www.onetonline.org/help/online/scales	온라인 도움말	미국	공개 척도 변환 설명	수준과 중요도는 서로 다른 척도	방법 요약 및 원문 링크
+KSCO	한국표준직업분류 고시	https://mods.go.kr/board.es?act=view&bid=107&list_no=431582&mid=a10403040000	제8차 2025년 시행	한국	공식 분류 체계	국제 직종과 자동 일치하지 않음	원문 링크와 코드 사용
+KR_GROUPS	지역별고용조사 부록3 분류 항목	https://mods.go.kr/boardDownload.es?bid=211&list_no=436157&seq=6#page=83	제8차	한국	공식 3자리 소분류	개별 기업의 직무 범위는 별도 평가	코드와 자체 매핑만 제공
+KEIS	한국직업사전	https://www.work.go.kr/consltJobCarpa/srch/jobDic/jobDicIntro.do?pageType=jobDicNotes	통합 제5판	한국	사업체 직무 조사와 KECO 분류	권리 판단·근속 기준으로 활용하기 어려움	설명 요약 및 원문 링크
+NCS	국가직무능력표준 개요	https://www.ncs.go.kr/vt/guide/ncsTrainGuide.pdf	직업훈련 가이드	한국	능력단위 요소 및 수행 준거	교육 설계용 준거의 직종별 검증 필요	방법 요약 및 원문 링크
+NCS_SW	NCS 기반 응용SW개발 직무 설명	https://www.alio.go.kr/download/download.json?fileNo=2960369	NCS 기반 직무 설명	한국	단일 채용기관의 과업 정의	채용시장 전체 빈도 추정 불가	과업을 연구진이 재서술, 원문 링크
+ESCO	ESCO occupations and ISCO-08	https://esco.ec.europa.eu/en/node/500	ESCO 1.2.0	유럽·국제	전문가 직종 기술과 ISCO 단위군 분류	ESCO→ISCO 다대일, SOC나 KSCO 전환표 별도 필요	구조 요약 및 원문 링크
+ILO	Generative AI and Jobs	https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure	WP 140, 2025	폴란드·국제	1640명 응답과 과업·전문가 평가를 통한 노출도 추정	개인 숙련 하락률을 측정하지 않음	결과 요약 및 원문 링크
+QJE	Generative AI at Work	https://doi.org/10.1093/qje/qjae044	2025 학술지판	다국적 기업	고객상담원에 대한 순차 도입의 준실험 분석	특정 기업과 고객 상담의 업무 성과	결과 요약 및 원문 링크
+MATH	Generative AI without guardrails can harm learning	https://pubmed.ncbi.nlm.nih.gov/40560616/	PNAS 2025	튀르키예	고등학생 약 천 명 대상 수학 현장 실험	성인 직장인의 장기 이전에 추가 검증 필요	결과 요약 및 원문 링크
+METR	Early-2025 AI and experienced developers	https://arxiv.org/abs/2507.09089	2025 사전공개	공개소프트웨어	숙련 개발자 16명 246과제 무작위 실험	자기 저장소와 당시 도구에 국한	결과 요약 및 원문 링크
+PRACTICE	Deliberate practice and performance	https://pubmed.ncbi.nlm.nih.gov/24986855/	2014 메타분석	복수	분야별 연습과 수행 관계 종합	분산 설명률과 개인 학습속도는 다른 양	초록 요약 및 원문 링크
+CURVE	The power law repealed	https://pubmed.ncbi.nlm.nih.gov/10909131/	2000	복수 실험	24실험 475명의 곡선 적합	실험 과제를 직종 수준에 일반화하기 어려움	초록 요약 및 원문 링크
+MEMORY	Replication of the forgetting curve	https://doi.org/10.1371/journal.pone.0120644	2015	네덜란드	음절 재학습 과제의 반복 측정	운동·사회적 기술로 직접 외삽 불가	결과 요약 및 원문 링크
+MINCER	Schooling Experience and Earnings	https://www.nber.org/books-and-chapters/schooling-experience-and-earnings	1974	미국	교육·경력과 소득의 인적자본 분석	오늘날 한국 직무별 점당 임금 식별 불가	개념 요약 및 원문 링크
+INDEX	AI Index	https://hai.stanford.edu/ai-index/2025-ai-index-report	2025	국제	벤치마크·도입 지표 종합	서로 다른 벤치마크를 단일 r로 환산하기 어려움	개념 요약 및 원문 링크
+CLAUDE	Anthropic Economic Index	https://www.anthropic.com/research/the-anthropic-economic-index	2025 첫 보고서	Claude 서비스	대화 사용 기록을 과업에 대응	자기선택과 코딩 사용자 과대표집	결과 요약 및 원문 링크
+OPENAI	GPTs are GPTs	https://openai.com/index/gpts-are-gpts/	2023	미국	인간·모델의 업무 노출 평가	작업시간 단축 가능성과 채택·해고 구분	결과 요약 및 원문 링크
+MS	Working with AI	https://www.microsoft.com/en-us/research/publication/working-with-ai-measuring-the-occupational-implications-of-generative-ai/	2025	서비스 사용자	Copilot 대화 약 20만 건의 활동 분류	플랫폼 표본의 적용 가능성	결과 요약 및 원문 링크
+IMF	Gen-AI and the Future of Work	https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379	2024	국제	직무 노출과 잠재 보완을 이용한 시나리오	한국 개인의 장기 임금 확인 불가	결과 요약 및 원문 링크
+OECD	Employment Outlook	https://doi.org/10.1787/08785bba-en	2023	OECD	근로자와 기업 조사 및 문헌 종합	설문 응답과 실현 성과 구별 필요	개념 요약 및 원문 링크
+WEF	Future of Jobs Report	https://www.weforum.org/publications/the-future-of-jobs-report-2025/	2025	다국가	고용주 설문으로 향후 변화 조사	응답자의 기대에 기반	개념 요약 및 원문 링크
+MIT	Experimental evidence on productivity effects	https://pubmed.ncbi.nlm.nih.gov/37440646/	Science 2023	온라인 실험	대졸 전문직 453명의 문서 작성 무작위 실험	글쓰기 산출물 지표이며 도구 없는 수행 측정 아님	초록 요약 및 원문 링크
